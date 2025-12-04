@@ -81,7 +81,7 @@ print("\n" + "="*50)
 print("ЭКСПЕРИМЕНТЫ С ГИПЕРПАРАМЕТРАМИ")
 print("="*50)
 
-# 1. Perceptron - learning rates (ИСПРАВЛЕНО: используем масштабированные данные)
+# 1. Perceptron - learning rates
 learn_rates = [0.0001, 0.001, 0.01, 0.1, 0.5, 1.0]
 prc_val_acc = []
 prc_train_acc = []
@@ -109,7 +109,7 @@ best_lr = learn_rates[best_lr_idx]
 print(f"\n Best learning rate: {best_lr}")
 print(f" Validation Accuracy: {prc_val_acc[best_lr_idx]:.4f}")
 
-# 2. MLP - alpha (ИСПРАВЛЕНО: используем масштабированные данные)
+# 2. MLP - alpha
 alphas = [0.00001, 0.0001, 0.001, 0.01, 0.1, 1.0, 10.0]
 mlp_alpha_val_acc = []
 mlp_alpha_train_acc = []
@@ -143,7 +143,7 @@ best_alpha = alphas[best_alpha_idx]
 print(f"\n Best alpha: {best_alpha}")
 print(f" Validation Accuracy: {mlp_alpha_val_acc[best_alpha_idx]:.4f}")
 
-# 3. MLP - solvers (ИСПРАВЛЕНО: используем масштабированные данные)
+# 3. MLP - solvers
 solvers = ['lbfgs', 'sgd', 'adam']
 mlp_solv_val_acc = []
 mlp_solv_train_ac = []
