@@ -88,10 +88,6 @@ print(f"Точность Perceptron: {accuracy_perceptron:.4f}")
 print(f"Точность MLPClassifier: {accuracy_mlp:.4f}")
 ```
 
-![alt text](MLLab4\1.png)
-
-у датасета хорошие разделенные данные, поэтому он стремится к 1
-
 ## Гиперпараметры для эксперимента
 hidden_layer_sizes - размеры скрытых слоев нейронной сети
 
@@ -193,10 +189,7 @@ print(f"Perceptron: {accuracy_perceptron:.4f}")
 print(f"MLPClassifier (базовый): {accuracy_mlp:.4f}")
 print(f"MLPClassifier (оптимизированный): {accuracy_best:.4f}")
 ```
-Путем перебора различных комбинаций получаем следующие наилучшие значения:
-![alt text](MLLab4/5.png)
 
-![alt text](MLLab4/2.png)
 
 ![alt text](MLLab4/3.png)
 
